@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="thGrad" x1="16" y1="3" x2="16" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="45%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,3 26,11 23,26 16,29 9,26 6,11" fill="url(#thGrad)" stroke="#7c2d12" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="16" cy="15.5" r="4.5" fill="#ffedd5" stroke="#c2410c" stroke-width="1"/>
+  <circle cx="16" cy="15.5" r="2" fill="#ea580c"/>
+</svg>

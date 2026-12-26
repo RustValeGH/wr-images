@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="auOuter" x1="4" y1="2" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="auInner" x1="8" y1="6" x2="24" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="50%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="url(#auOuter)" stroke="#92400e" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="16,6 24.5,10.9 24.5,21.1 16,26 7.5,21.1 7.5,10.9" fill="url(#auInner)" stroke="#fef9c3" stroke-opacity="0.85" stroke-width="1"/>
+  <text x="16" y="19.6" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#451a03" letter-spacing="-0.4">Au</text>
+</svg>
